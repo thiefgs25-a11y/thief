@@ -1,0 +1,162 @@
+{
+  "1004번": {
+    "referenceDate": "2026-03-02",
+    "baseRotation": [
+      "3700",
+      "3701",
+      "3708",
+      "3709",
+      "3712",
+      "3453",
+      "3459",
+      "3476",
+      "3659",
+      "3667",
+      "3669"
+    ],
+    "offDayRules": {
+      "weekday": [
+        5,
+        6
+      ],
+      "saturday": [
+        5,
+        6
+      ],
+      "sunday": [
+        5,
+        6
+      ]
+    },
+    "shiftRules": {
+      "weekday": 2,
+      "saturday": 3,
+      "sunday": 3
+    },
+    "route": "1004번",
+    "isRotating": true,
+    "updatedAt": "2026-03-05T02:24:32.399Z"
+  },
+  "3002번": {
+    "referenceDate": "2026-02-01",
+    "baseRotation": [
+      "3478",
+      "3704",
+      "3653",
+      "3657",
+      "3658",
+      "3702",
+      "금진",
+      "3703",
+      "금진",
+      "3710"
+    ],
+    "offDayRules": {
+      "weekday": [],
+      "saturday": [],
+      "sunday": []
+    },
+    "shiftRules": {
+      "weekday": 1,
+      "saturday": 3,
+      "sunday": 3
+    }
+  },
+  "3005번": {
+    "referenceDate": "2026-02-01",
+    "baseRotation": [
+      "3705",
+      "3711",
+      "3454",
+      "3466",
+      "2107",
+      "3655",
+      "3656"
+    ],
+    "offDayRules": {
+      "weekday": [],
+      "saturday": [],
+      "sunday": []
+    },
+    "shiftRules": {
+      "weekday": 1,
+      "saturday": 1,
+      "sunday": 1
+    },
+    "route": "3005번",
+    "isRotating": true,
+    "updatedAt": "2026-03-04T01:25:42.409Z"
+  },
+  "2000번": {
+    "referenceDate": "2026-03-04",
+    "baseRotation": [
+      "3473",
+      "3680",
+      "동남",
+      "동남",
+      "동원",
+      "동진"
+    ],
+    "offDayRules": {
+      "weekday": [],
+      "saturday": [],
+      "sunday": []
+    },
+    "shiftRules": {
+      "weekday": 1,
+      "saturday": 1,
+      "sunday": 1
+    },
+    "route": "2000번",
+    "isRotating": true,
+    "updatedAt": "2026-03-04T12:21:35.000Z"
+  },
+  "109번": {
+    "referenceDate": "2026-02-01",
+    "baseRotation": [
+      "5533",
+      "5514"
+    ],
+    "offDayRules": {
+      "weekday": [],
+      "saturday": [],
+      "sunday": []
+    },
+    "shiftRules": {
+      "weekday": 1,
+      "saturday": 1,
+      "sunday": 1
+    },
+    "route": "109번",
+    "isRotating": true,
+    "updatedAt": "2026-03-04T01:48:39.324Z"
+  },
+  "reserveDrivers": {
+    "baseList": [
+      "김형규",
+      "김성준",
+      "박진호",
+      "최종일",
+      "강동주",
+      "김태완",
+      "권동민",
+      "김휘운",
+      "진호준",
+      "정태호",
+      "윤성민",
+      "천상웅",
+      "김태우",
+      "이항용",
+      "손준혁",
+      "천명구",
+      "신지훈",
+      "박규진"
+    ],
+    "rotationRules": {
+      "offDays": {},
+      "specificOffDates": {}
+    },
+    "referenceDate": "2026-03-01",
+    "updatedAt": "2026-03-06T09:37:00.000Z"
+  }
+}
